@@ -1,0 +1,12 @@
+.hermes/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env*
+.venv/
+*.db*
+*.sqlite*
+*.lock
+*.log
+*.zip
+node_modules/

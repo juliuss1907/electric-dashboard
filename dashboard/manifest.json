@@ -1,0 +1,1 @@
+{"name":"electric-dashboard","label":"Điện năng","description":"Điện laptop ước tính","icon":"BarChart3","version":"0.1.0","tab":{"path":"/electric-dashboard","position":"after:analytics"},"entry":"dist/index.js","api":"plugin_api.py"}

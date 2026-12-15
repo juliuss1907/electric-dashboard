@@ -1,0 +1,13 @@
+[Unit]
+Description=Electric Dashboard laptop sampler
+
+[Service]
+Type=simple
+Environment=OTHER_W=10
+ExecStart=/usr/bin/python3 -B %h/.local/share/hermes-electric/plugin/meter.py
+Restart=on-failure
+RestartSec=15
+UMask=0077
+
+[Install]
+WantedBy=default.target
